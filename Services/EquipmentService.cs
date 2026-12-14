@@ -1,3 +1,4 @@
+
 public class EquipmentService
 {
     private readonly List<Equipment> equipmentList = new List<Equipment>();
@@ -31,9 +32,16 @@ public class EquipmentService
 
         equipment.MarkUnavailable();
     }
-    public List<Equipment> GetUnavailableEquipment()
-{
-    return equipmentList.Where(e => !e.IsAvailable).ToList();
-}
 
+    public List<Equipment> GetUnavailableEquipment()
+    {
+        return equipmentList.Where(e => !e.IsAvailable).ToList();
+    }
+
+    public List<Equipment> FindEquipmentByName(string name)
+    {
+        return equipmentList
+            .Where(e => e.Name.Contains(name, StringComparison.OrdinalIgnoreCase))
+            .ToList();
+    }
 }
