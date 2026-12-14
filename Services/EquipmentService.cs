@@ -31,4 +31,9 @@ public class EquipmentService
 
         equipment.MarkUnavailable();
     }
+    public List<Equipment> GetUnavailableEquipment()
+{
+    return equipmentList.Where(e => !e.IsAvailable).ToList();
+}
+
 }
