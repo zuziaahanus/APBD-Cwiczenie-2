@@ -66,5 +66,12 @@ public class RentalService
     {
         return rentalList.Where(r => r.IsActive).ToList();
     }
-    
+
+        public List<Rental> GetRentalHistoryForUser(Guid userId)
+    {
+        return rentalList
+            .Where(r => r.User.Id == userId)
+            .ToList();
+    }
+
 }
