@@ -56,4 +56,9 @@ public class RentalService
     {
         return rentalList;
     }
+
+        public List<Rental> GetCompletedRentals()
+    {
+        return rentalList.Where(r => !r.IsActive).ToList();
+    }
 }
