@@ -61,4 +61,10 @@ public class RentalService
     {
         return rentalList.Where(r => !r.IsActive).ToList();
     }
+
+        public List<Rental> GetAllActiveRentals()
+    {
+        return rentalList.Where(r => r.IsActive).ToList();
+    }
+    
 }
