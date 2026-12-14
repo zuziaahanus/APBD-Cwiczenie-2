@@ -15,9 +15,9 @@ A console application written in C# for managing university equipment rentals.
 - Generating rental reports.
 
 ## Project structure
-- Models – domain classes representing equipment, users and rentals.
-- Services – business logic for managing equipment, users, rentals and reports.
-- Program.cs – application entry point and demonstration scenario.
+- Models ï¿½ domain classes representing equipment, users and rentals.
+- Services ï¿½ business logic for managing equipment, users, rentals and reports.
+- Program.cs ï¿½ application entry point and demonstration scenario.
 
 ## Object-oriented design
 The project uses inheritance and encapsulation.
@@ -42,9 +42,3 @@ This separation improves cohesion and reduces coupling between components.
 3. Open the project directory in a terminal.
 4. Run the application using:
 
-```bash
-dotnet run
-```
-`
-`
-`
