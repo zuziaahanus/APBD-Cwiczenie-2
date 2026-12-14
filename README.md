@@ -35,3 +35,16 @@ This separation improves cohesion and reduces coupling between components.
 - C#
 - .NET
 - Git and GitHub
+
+## How to run
+1. Install the .NET SDK.
+2. Clone the repository.
+3. Open the project directory in a terminal.
+4. Run the application using:
+
+```bash
+dotnet run
+```
+`
+`
+`
